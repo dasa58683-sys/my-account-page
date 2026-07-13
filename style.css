@@ -1,0 +1,554 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding-bottom: 60px;
+    /* margin: 0; */
+}
+
+/* ==========================
+        ACCOUNT HEADER
+========================== */
+
+.account-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:22px 16px 18px;
+
+    background:#fff;
+
+}
+
+.account-header h1{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#111;
+
+}
+
+.header-icons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.icon-btn{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    background:#fff;
+
+    border-radius:50%;
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    cursor:pointer;
+
+}
+
+.icon-btn i{
+
+    font-size:24px;
+
+    color:#222;
+
+}
+
+.notification-dot{
+
+    width:9px;
+
+    height:9px;
+
+    background:#ff3f6c;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:7px;
+
+    right:8px;
+
+    border:2px solid #fff;
+
+}
+
+/* ==========================
+        PROFILE CARD
+========================== */
+
+.profile-card{
+
+    margin:0 16px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    box-shadow:0 4px 18px rgba(0,0,0,.06);
+
+    overflow:hidden;
+
+}
+
+.profile-top{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    padding:20px 16px;
+
+    background:linear-gradient(135deg,#fff,#fff5f8);
+
+}
+
+.profile-image{
+
+    width:82px;
+
+    height:82px;
+
+    border-radius:50%;
+
+    background:#fff0f5;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-shrink:0;
+
+}
+
+.profile-image i{
+
+    font-size:42px;
+
+    color:#ff3f6c;
+
+}
+
+.profile-info{
+
+    flex:1;
+
+}
+
+.profile-info h2{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    color:#222;
+
+    margin-bottom:6px;
+
+}
+
+.profile-info p{
+
+    font-size:16px;
+
+    color:#666;
+
+    margin-bottom:10px;
+
+}
+
+.profile-info a{
+
+    text-decoration:none;
+
+    color:#ff3f6c;
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+.profile-info a i{
+
+    margin-left:6px;
+
+    font-size:14px;
+
+}
+
+.profile-stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    border-top:1px solid #f1f1f1;
+
+}
+
+.stat-item{
+
+    padding:18px 8px;
+
+    text-align:center;
+
+}
+
+.stat-item:not(:last-child){
+
+    border-right:1px solid #f1f1f1;
+
+}
+
+.stat-item i{
+
+    font-size:22px;
+
+    color:#ff3f6c;
+
+    margin-bottom:10px;
+
+}
+
+.stat-item h3{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#222;
+
+    margin-bottom:4px;
+
+}
+
+.stat-item span{
+
+    display:block;
+
+    font-size:14px;
+
+    color:#666;
+
+}
+
+/*==========================
+        MY ORDERS
+===========================*/
+
+.orders-section{
+
+    margin:22px 16px;
+
+}
+
+.orders-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:14px;
+
+}
+
+.orders-header h2{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#111;
+
+}
+
+.orders-header a{
+
+    text-decoration:none;
+
+    color:#ff3f6c;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+.orders-header a i{
+
+    margin-left:6px;
+
+    font-size:14px;
+
+}
+
+.orders-card{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    background:#fff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 4px 16px rgba(0,0,0,.06);
+
+}
+
+.order-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px 8px;
+
+}
+
+.order-item:not(:last-child){
+
+    border-right:1px solid #f1f1f1;
+
+}
+
+.order-item i{
+
+    font-size:24px;
+
+    color:#ff3f6c;
+
+    margin-bottom:10px;
+
+}
+
+.order-item span{
+
+    font-size:15px;
+
+    color:#333;
+
+    font-weight:500;
+
+    text-align:center;
+
+}
+
+/*==========================
+        ACCOUNT MENU
+===========================*/
+
+.account-menu{
+
+    margin:22px 16px;
+
+}
+
+.menu-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 4px 16px rgba(0,0,0,.06);
+
+}
+
+.menu-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 16px;
+
+    text-decoration:none;
+
+    color:#222;
+
+    border-bottom:1px solid #f3f3f3;
+
+}
+
+.menu-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.menu-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.menu-left i{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#fff2f6;
+
+    color:#ff3f6c;
+
+    border-radius:50%;
+
+    font-size:18px;
+
+}
+
+.menu-left span{
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+
+.menu-item .fa-angle-right{
+
+    color:#999;
+
+    font-size:16px;
+
+}
+
+/*==========================
+        LOGOUT SECTION
+===========================*/
+
+.logout-section{
+
+    margin:24px 16px 100px;
+
+    text-align:center;
+
+}
+
+/* Logout Button */
+
+.logout-btn{
+
+    width:100%;
+
+    height:54px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#ff3f6c;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    box-shadow:0 6px 18px rgba(255,63,108,.25);
+
+    transition:.25s;
+
+}
+
+.logout-btn:active{
+
+    transform:scale(.98);
+
+}
+
+.logout-btn i{
+
+    font-size:18px;
+
+}
+
+/* App Version */
+
+/* .app-version{
+
+    margin-top:22px;
+
+}
+
+.app-version h4{
+
+    font-size:16px;
+
+    color:#222;
+
+    margin-bottom:4px;
+
+}
+
+.app-version p{
+
+    font-size:13px;
+
+    color:#888;
+
+} */
