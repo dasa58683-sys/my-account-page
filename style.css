@@ -300,7 +300,7 @@ body{
 
     box-shadow: 0 2px 8px rgba(0,0,0,0.04);
 
-    transition: all .3s ease;
+    /* transition: all .3s ease; */
 
     padding-left: 10px;
 
@@ -330,7 +330,7 @@ body{
 
 .stat-item:hover{
 
-    transform: translateY(-3px);
+    /* transform: translateY(-3px); */
 
     box-shadow: 0 5px 15px rgba(0,0,0,0.08);
 
